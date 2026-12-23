@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 160" width="490" height="160" role="img" aria-label="esp32-rtos-env-monitor: Monitor ambiental com FreeRTOS: BME280, alarme, JSON e CAN. Em andamento.">
+<rect width="490" height="160" fill="#0b0f14"/>
+<g font-family="Consolas, 'Courier New', monospace"><path d="M10 10H462L480 28V150H28L10 132Z" fill="#0f1720" stroke="#f43f8e" stroke-width="2"/><text x="28" y="46" font-size="19" font-weight="700" fill="#e8f4f8">esp32-rtos-env-monitor</text><text x="28" y="76" font-size="15" fill="#9fb4bf">Monitor ambiental com FreeRTOS: BME280,</text><text x="28" y="97" font-size="15" fill="#9fb4bf">alarme, JSON e CAN. Em andamento.</text><text x="28" y="134" font-size="13" fill="#f43f8e">C · ESP32 · FreeRTOS</text></g>
+</svg>
